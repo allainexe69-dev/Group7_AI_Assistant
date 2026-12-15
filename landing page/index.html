@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Smart AI Assistant - trợ lý AI hỗ trợ học sinh, sinh viên quản lý công việc học tập và đề xuất lịch học phù hợp.">
+  <title>Smart AI Assistant | Trang chủ</title>
+  <style>
+    :root{--ink:#15243a;--muted:#637187;--blue:#4169e1;--blue-dark:#294bb8;--mint:#b9f0df;--paper:#f5f7fb;--white:#fff;--line:#e4eaf2;--shadow:0 22px 60px rgba(22,43,79,.12)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.container{width:min(1120px,calc(100% - 40px));margin:auto}
+    .site-header{position:sticky;top:0;z-index:10;background:rgba(245,247,251,.9);backdrop-filter:blur(14px);border-bottom:1px solid rgba(228,234,242,.8)}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:-.04em;font-size:1.08rem}.brand-mark{width:38px;height:38px;border-radius:12px;background:var(--blue);color:#fff;display:grid;place-items:center;box-shadow:0 8px 18px rgba(65,105,225,.25)}.brand-mark svg{width:22px;height:22px}.nav-links{display:flex;align-items:center;gap:30px;color:#58677e;font-size:.94rem;font-weight:650}.nav-links a{transition:color .2s}.nav-links a:hover,.nav-links a[aria-current="page"]{color:var(--blue)}.nav-cta{padding:10px 17px;border-radius:11px;background:var(--ink);color:#fff!important}.nav-cta:hover{background:var(--blue-dark)}
+    .hero{padding:76px 0 84px;background:radial-gradient(circle at 80% 15%,rgba(185,240,223,.55),transparent 28%),linear-gradient(135deg,#f7f9ff 0%,#edf2ff 100%);overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.04fr .96fr;align-items:center;gap:56px}.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border:1px solid #dce5fb;background:rgba(255,255,255,.72);border-radius:999px;color:var(--blue-dark);font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.eyebrow-dot{width:7px;height:7px;border-radius:50%;background:#39b98a}.hero h1{font-size:clamp(2.6rem,5vw,4.55rem);line-height:1.06;letter-spacing:-.065em;margin:22px 0 20px;max-width:640px}.hero h1 span{color:var(--blue)}.hero-copy{max-width:580px;color:#596981;font-size:1.08rem;margin:0 0 30px}.actions{display:flex;flex-wrap:wrap;gap:12px}.button{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 19px;border-radius:12px;font-weight:750;font-size:.95rem;transition:transform .2s,box-shadow .2s}.button:hover{transform:translateY(-2px)}.button-primary{background:var(--blue);color:#fff;box-shadow:0 12px 24px rgba(65,105,225,.22)}.button-secondary{background:#fff;border:1px solid var(--line);color:var(--ink)}.hero-note{margin-top:25px;color:#7a8799;font-size:.84rem}
+    .visual-wrap{position:relative;padding:20px}.visual-glow{position:absolute;inset:12% 4% 4% 12%;background:linear-gradient(135deg,#a8dff0,#c2f1df);filter:blur(45px);opacity:.7;border-radius:50%}.dashboard{position:relative;background:#fff;border:1px solid rgba(255,255,255,.8);border-radius:24px;padding:23px;box-shadow:var(--shadow);transform:rotate(1.5deg)}.dash-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}.dash-title{font-weight:800;font-size:1.02rem}.dash-date{font-size:.78rem;color:#7b8798}.dash-label{font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:#8693a7;margin:17px 0 9px}.task{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #edf0f5}.task:last-child{border:0}.task-icon{width:37px;height:37px;display:grid;place-items:center;border-radius:11px;background:#edf1ff;color:var(--blue);font-weight:800}.task:nth-of-type(3) .task-icon{background:#e9faf3;color:#24966d}.task:nth-of-type(4) .task-icon{background:#fff4e5;color:#cc8a28}.task-main{flex:1}.task-name{font-size:.88rem;font-weight:750}.task-sub{font-size:.74rem;color:#8792a3}.task-time{font-size:.76rem;font-weight:750;color:#66748a;white-space:nowrap}.progress-card{margin-top:18px;padding:15px;background:#f5f7fc;border-radius:15px}.progress-top{display:flex;justify-content:space-between;font-size:.78rem;font-weight:750}.progress-track{height:7px;background:#e1e7f2;border-radius:99px;margin-top:10px;overflow:hidden}.progress-fill{height:100%;width:68%;background:linear-gradient(90deg,var(--blue),#72cbb0);border-radius:99px}.floating-chip{position:absolute;background:#fff;padding:12px 15px;border-radius:14px;box-shadow:0 12px 30px rgba(22,43,79,.12);font-size:.78rem;font-weight:750}.chip-one{top:0;right:-6px;color:#248665}.chip-two{bottom:1px;left:-4px;color:var(--blue-dark)}
+    section{padding:78px 0}.section-head{max-width:690px;margin-bottom:34px}.kicker{color:var(--blue);font-size:.76rem;font-weight:850;letter-spacing:.12em;text-transform:uppercase}.section-head h2{margin:9px 0 12px;font-size:clamp(1.9rem,3vw,2.65rem);letter-spacing:-.05em;line-height:1.15}.section-head p{margin:0;color:var(--muted)}.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature-card{padding:25px;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 8px 24px rgba(22,43,79,.035)}.feature-icon{width:44px;height:44px;display:grid;place-items:center;border-radius:13px;background:#edf1ff;color:var(--blue);font-size:1.15rem;font-weight:900}.feature-card h3{margin:17px 0 7px;font-size:1.08rem}.feature-card p{margin:0;color:var(--muted);font-size:.92rem}.band{padding:58px 0;background:var(--ink);color:#fff}.band-inner{display:flex;align-items:center;justify-content:space-between;gap:28px}.band h2{font-size:clamp(1.7rem,3vw,2.35rem);letter-spacing:-.045em;line-height:1.2;margin:0 0 9px}.band p{color:#c4cfdf;margin:0;max-width:650px}.band .button{background:var(--mint);color:#123b35;white-space:nowrap}.footer{padding:28px 0;color:#8290a3;font-size:.82rem}.footer-inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:22px}
+    @media(max-width:850px){.hero-grid{grid-template-columns:1fr;gap:28px}.hero{padding:58px 0}.visual-wrap{max-width:560px;margin:auto;width:100%}.feature-grid{grid-template-columns:1fr 1fr}.band-inner{align-items:flex-start;flex-direction:column}}
+    @media(max-width:580px){.container{width:min(100% - 30px,1120px)}.nav{padding:13px 0;align-items:flex-start;flex-direction:column;gap:12px}.nav-links{width:100%;gap:18px;flex-wrap:wrap;font-size:.87rem}.nav-cta{padding:7px 11px}.hero h1{font-size:2.7rem}.hero-copy{font-size:1rem}.visual-wrap{padding:12px 4px}.dashboard{padding:17px}.floating-chip{font-size:.69rem;padding:9px 11px}.feature-grid{grid-template-columns:1fr}section{padding:58px 0}.task-time{font-size:.68rem}}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="Smart AI Assistant - Trang chủ">
+        <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/><path d="m9 9 2 2 4-4"/></svg></span>
+        <span>Smart AI Assistant</span>
+      </a>
+      <nav class="nav-links" aria-label="Điều hướng chính">
+        <a href="index.html" aria-current="page">Trang chủ</a>
+        <a href="About.html">Về dự án</a>
+        <a href="member.html">Thành viên</a>
+        <a class="nav-cta" href="About.html#how-it-works">Khám phá dự án <span aria-hidden="true">→</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow"><span class="eyebrow-dot"></span> AI-powered study planning</div>
+          <h1>Học tập có kế hoạch. <span>Chủ động từng ngày.</span></h1>
+          <p class="hero-copy">Smart AI Assistant là trợ lý học tập cá nhân hỗ trợ học sinh, sinh viên quản lý công việc, theo dõi tiến độ và đề xuất lịch học phù hợp với deadline, thời gian rảnh và thói quen của mỗi người.</p>
+          <div class="actions">
+            <a class="button button-primary" href="About.html">Tìm hiểu dự án <span aria-hidden="true">→</span></a>
+            <a class="button button-secondary" href="member.html">Gặp gỡ nhóm</a>
+          </div>
+          <p class="hero-note">Một dự án hướng đến việc biến danh sách việc cần làm thành kế hoạch học tập rõ ràng và khả thi.</p>
+        </div>
+        <div class="visual-wrap" aria-label="Minh họa bảng kế hoạch học tập">
+          <div class="visual-glow"></div>
+          <div class="dashboard">
+            <div class="dash-top"><div class="dash-title">Kế hoạch học tập</div><div class="dash-date">Hình này chỉ có chức năng minh họa</div></div>
+            <div class="dash-label">Các nhiệm vụ trong ngày</div>
+            <div class="task"><div class="task-icon">01</div><div class="task-main"><div class="task-name">Ôn tập môn Toán</div><div class="task-sub">Ưu tiên cao · Ôn chương 3</div></div><div class="task-time">08:00–09:00</div></div>
+            <div class="task"><div class="task-icon">02</div><div class="task-main"><div class="task-name">Hoàn thành bài tập</div><div class="task-sub">Ưu tiên trung bình · Bài tập tuần</div></div><div class="task-time">14:00–15:00</div></div>
+            <div class="task"><div class="task-icon">03</div><div class="task-main"><div class="task-name">Đọc tài liệu dự án</div><div class="task-sub">Theo tiến độ · Chuẩn bị nội dung</div></div><div class="task-time">19:00–19:45</div></div>
+            <div class="progress-card"><div class="progress-top"><span>Tiến độ minh họa</span><span>68%</span></div><div class="progress-track"><div class="progress-fill"></div></div></div>
+          </div>
+          <div class="floating-chip chip-one">✓ Theo dõi tiến độ</div>
+          <div class="floating-chip chip-two">Gợi ý lịch học</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">Vì sao cần trợ lý học tập?</div>
+          <h2>Không chỉ ghi nhớ việc cần làm — mà còn biết nên làm gì tiếp theo.</h2>
+          <p>Nhiều nhiệm vụ, deadline gần nhau và thời gian rảnh hạn chế khiến việc tự sắp xếp lịch học trở nên khó khăn. Dự án hướng đến hỗ trợ người học đưa ra kế hoạch rõ ràng và tối ưu hơn.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card"><div class="feature-icon">✧</div><h3>Phân tích công việc</h3><p>AI hỗ trợ hiểu mô tả nhiệm vụ, chia công việc lớn thành các bước nhỏ và ước lượng thời lượng cần thiết.</p></article>
+          <article class="feature-card"><div class="feature-icon">↗</div><h3>Sắp xếp mức ưu tiên</h3><p>Xem xét deadline, mức độ quan trọng, khối lượng còn lại và các công việc phụ thuộc để xác định thứ tự phù hợp.</p></article>
+          <article class="feature-card"><div class="feature-icon">▦</div><h3>Đề xuất lịch học</h3><p>Phân bổ nhiệm vụ vào các khung giờ rảnh, hỗ trợ nhận diện xung đột và cập nhật kế hoạch khi tiến độ thay đổi.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="container band-inner">
+        <div><h2>Một kế hoạch phù hợp bắt đầu từ việc hiểu đúng công việc.</h2><p>Tìm hiểu mục tiêu, các chức năng dự kiến và cách Smart AI Assistant hỗ trợ quản lý việc học.</p></div>
+        <a class="button" href="About.html">Khám phá cách hoạt động <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><span>© 2026 · Smart AI Assistant</span><span>Student task scheduling & prioritization project</span></div></footer>
+</body>
+</html>
