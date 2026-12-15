@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tìm hiểu Smart AI Assistant: vấn đề dự án giải quyết, chức năng và cách tiếp cận xây dựng trợ lý lập lịch học tập.">
+  <title>Về dự án | Smart AI Assistant</title>
+  <style>
+    :root{--ink:#15243a;--muted:#637187;--blue:#4169e1;--blue-dark:#294bb8;--mint:#b9f0df;--paper:#f5f7fb;--white:#fff;--line:#e4eaf2;--shadow:0 18px 48px rgba(22,43,79,.08)}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}.container{width:min(1080px,calc(100% - 40px));margin:auto}.site-header{position:sticky;top:0;z-index:10;background:rgba(245,247,251,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:-.04em}.brand-mark{width:38px;height:38px;border-radius:12px;background:var(--blue);color:white;display:grid;place-items:center}.brand-mark svg{width:22px}.nav-links{display:flex;align-items:center;gap:28px;color:#58677e;font-size:.94rem;font-weight:650}.nav-links a:hover,.nav-links a[aria-current=page]{color:var(--blue)}.nav-cta{padding:10px 16px;border-radius:11px;background:var(--ink);color:white!important}.page-hero{padding:72px 0 62px;background:radial-gradient(circle at 88% 5%,rgba(185,240,223,.5),transparent 28%),linear-gradient(135deg,#f7f9ff,#edf2ff)}.eyebrow{color:var(--blue);font-size:.76rem;font-weight:850;letter-spacing:.12em;text-transform:uppercase}.page-hero h1{font-size:clamp(2.3rem,5vw,3.8rem);line-height:1.1;letter-spacing:-.06em;max-width:760px;margin:12px 0 16px}.page-hero p{max-width:720px;color:var(--muted);font-size:1.08rem;margin:0}.content-section{padding:64px 0}.section-title{font-size:clamp(1.7rem,3vw,2.35rem);line-height:1.18;letter-spacing:-.045em;margin:8px 0 14px}.section-intro{max-width:760px;color:var(--muted);margin:0 0 28px}.kicker{color:var(--blue);font-size:.76rem;font-weight:850;letter-spacing:.12em;text-transform:uppercase}.problem-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.info-card{background:white;border:1px solid var(--line);border-radius:17px;padding:23px;box-shadow:0 7px 22px rgba(22,43,79,.035)}.number{width:34px;height:34px;border-radius:10px;background:#edf1ff;color:var(--blue);display:grid;place-items:center;font-weight:850;font-size:.82rem}.info-card h3{margin:15px 0 7px;font-size:1.05rem}.info-card p{color:var(--muted);font-size:.91rem;margin:0}.soft-section{background:#edf2fa}.solution-list{display:grid;gap:13px}.solution-item{display:grid;grid-template-columns:48px 1fr;gap:16px;background:white;border:1px solid var(--line);padding:19px;border-radius:15px}.solution-icon{width:44px;height:44px;border-radius:13px;background:#edf1ff;color:var(--blue);display:grid;place-items:center;font-weight:900;font-size:1.05rem}.solution-item h3{margin:0 0 4px;font-size:1rem}.solution-item p{margin:0;color:var(--muted);font-size:.91rem}.workflow{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;counter-reset:step}.workflow-card{position:relative;background:white;border:1px solid var(--line);border-radius:16px;padding:20px 17px}.workflow-card::before{counter-increment:step;content:"0" counter(step);display:block;color:var(--blue);font-size:.75rem;font-weight:900;letter-spacing:.1em;margin-bottom:15px}.workflow-card h3{font-size:.98rem;margin:0 0 7px}.workflow-card p{font-size:.86rem;color:var(--muted);margin:0}.data-grid{display:grid;grid-template-columns:1fr 1fr;gap:17px}.data-panel{background:white;border:1px solid var(--line);border-radius:17px;padding:24px}.data-panel h3{margin:0 0 12px}.data-panel ul{margin:0;padding-left:19px;color:var(--muted)}.data-panel li{margin:7px 0}.note{margin-top:22px;padding:17px 19px;background:#eaf8f3;border:1px solid #cceee1;border-radius:14px;color:#286b55;font-size:.9rem}.tech-row{display:flex;flex-wrap:wrap;gap:10px}.tech-pill{padding:10px 15px;background:white;border:1px solid var(--line);border-radius:999px;font-size:.9rem;font-weight:750;color:#40516d}.footer{padding:27px 0;color:#8290a3;font-size:.82rem}.footer-inner{border-top:1px solid var(--line);padding-top:21px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:800px){.problem-grid{grid-template-columns:1fr 1fr}.workflow{grid-template-columns:1fr 1fr}}@media(max-width:580px){.container{width:calc(100% - 30px)}.nav{padding:13px 0;align-items:flex-start;flex-direction:column;gap:12px}.nav-links{width:100%;gap:17px;flex-wrap:wrap;font-size:.86rem}.nav-cta{padding:7px 11px}.page-hero{padding:53px 0}.content-section{padding:48px 0}.problem-grid,.workflow,.data-grid{grid-template-columns:1fr}.solution-item{grid-template-columns:42px 1fr;padding:16px}.solution-icon{width:40px;height:40px}}
+  </style>
+</head>
+<body>
+  <header class="site-header"><div class="container nav">
+    <a class="brand" href="index.html"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/><path d="m9 9 2 2 4-4"/></svg></span><span>Smart AI Assistant</span></a>
+    <nav class="nav-links" aria-label="Điều hướng chính"><a href="index.html">Trang chủ</a><a href="About.html" aria-current="page">Về dự án</a><a href="member.html">Thành viên</a><a class="nav-cta" href="member.html">Nhóm thực hiện →</a></nav>
+  </div></header>
+
+  <main>
+    <section class="page-hero"><div class="container"><div class="eyebrow">About the project</div><h1>Một trợ lý đồng hành cùng kế hoạch học tập.</h1><p>Smart AI Assistant là dự án trợ lý ảo ứng dụng AI, hướng đến việc giúp học sinh, sinh viên quản lý các nhiệm vụ học tập, theo dõi tiến độ và gợi ý thời khóa biểu phù hợp với quỹ thời gian rảnh của bản thân.</p></div></section>
+
+    <section class="content-section"><div class="container">
+      <div class="kicker">01 · The problem</div><h2 class="section-title">Dự án muốn giải quyết vấn đề gì?</h2><p class="section-intro">Người học thường phải xử lý nhiều loại nhiệm vụ trong cùng một khoảng thời gian. Việc tự xác định thứ tự ưu tiên và phân bổ thời gian có thể trở nên khó khăn, đặc biệt khi deadline thay đổi hoặc khối lượng công việc tăng lên.</p>
+      <div class="problem-grid">
+        <article class="info-card"><div class="number">01</div><h3>Nhiều nhiệm vụ cùng lúc khó nắm bắt</h3><p>Bài tập, bài kiểm tra, báo cáo và dự án nhóm có thể xuất hiện đồng thời với những thời hạn khác nhau.</p></article>
+        <article class="info-card"><div class="number">02</div><h3>Khó sắp xếp ưu tiên hợp lý</h3><p>Người học cần cân nhắc mức độ quan trọng, deadline và thời lượng cần thiết để quyết định việc nào nên làm trước.</p></article>
+        <article class="info-card"><div class="number">03</div><h3>Khó duy trì kế hoạch</h3><p>Thời gian thực tế có thể khác dự kiến. Khi tiến độ thay đổi, lịch cũ dễ không còn phù hợp.</p></article>
+      </div>
+    </div></section>
+
+    <section class="content-section soft-section"><div class="container">
+      <div class="kicker">02 · The solution</div><h2 class="section-title">Smart AI Assistant giải quyết như thế nào?</h2><p class="section-intro">Hệ thống hướng đến việc tập hợp thông tin học tập vào một nơi, sử dụng AI để hỗ trợ phân tích nhiệm vụ và áp dụng logic lập lịch để đề xuất kế hoạch dựa trên thời gian cùng các ràng buộc của người dùng.</p>
+      <div class="solution-list">
+        <article class="solution-item"><div class="solution-icon">✧</div><div><h3>Phân tích và chia nhỏ công việc</h3><p>Tiếp nhận mô tả do người dùng nhập, nhận diện các yêu cầu chính và đề xuất những bước nhỏ hơn cùng thời lượng dự kiến.</p></div></article>
+        <article class="solution-item"><div class="solution-icon">▤</div><div><h3>Lưu trữ môn học và nhiệm vụ</h3><p>Quản lý thông tin môn học, danh sách công việc, deadline và các nhiệm vụ liên quan để người dùng có thể theo dõi tập trung.</p></div></article>
+        <article class="solution-item"><div class="solution-icon">◷</div><div><h3>Theo dõi tiến độ hoàn thành</h3><p>Ghi nhận trạng thái và tiến độ do người dùng cập nhật, từ đó xác định khối lượng công việc còn lại.</p></div></article>
+        <article class="solution-item"><div class="solution-icon">▦</div><div><h3>Gợi ý thời khóa biểu học tập</h3><p>Sắp xếp nhiệm vụ vào các khung giờ khả dụng, xem xét deadline, mức độ ưu tiên, thời lượng và thứ tự phụ thuộc.</p></div></article>
+        <article class="solution-item"><div class="solution-icon">↻</div><div><h3>Phân tích thói quen và điều chỉnh</h3><p>Xem xét tùy chọn học tập cùng dữ liệu tiến độ, chẳng hạn thời lượng phiên học và chênh lệch giữa thời gian dự kiến với thực tế, để hỗ trợ tinh chỉnh kế hoạch.</p></div></article>
+      </div>
+    </div></section>
+
+    <section class="content-section" id="how-it-works"><div class="container">
+      <div class="kicker">03 · How it works</div><h2 class="section-title">Quy trình hoạt động dự kiến</h2><p class="section-intro">Từ dữ liệu người dùng cung cấp đến lịch học được đề xuất, hệ thống được định hướng theo bốn giai đoạn tổng quát.</p>
+      <div class="workflow">
+        <article class="workflow-card"><h3>Nhập thông tin</h3><p>Người dùng cung cấp môn học, công việc, trình độ, deadline, thời gian rảnh và tiến độ hiện tại.</p></article>
+        <article class="workflow-card"><h3>Phân tích nhiệm vụ</h3><p>AI Analysis hỗ trợ phân tích mô tả, chia nhỏ nhiệm vụ và ước lượng thời lượng dựa vào trình độ người dùng.</p></article>
+        <article class="workflow-card"><h3>Gợi ý và tạo lịch học</h3><p>Chương trình xem xét mức ưu tiên và ràng buộc thời gian để sắp xếp gợi ý lịch, người dùng có thể sử dụng lịch gợi ý hoặc tự sắp xếp.</p></article>
+        <article class="workflow-card"><h3>Theo dõi & cập nhật</h3><p>Người dùng cập nhật tiến độ; kế hoạch có thể được xem xét và điều chỉnh lại phù hợp bối cảnh thực tế.</p></article>
+      </div>
+    </div></section>
+
+    <section class="content-section soft-section"><div class="container">
+      <div class="kicker">04 · Information management</div><h2 class="section-title">Những thông tin hệ thống quan tâm</h2><p class="section-intro">Thay vì xử lý mọi dữ liệu không liên quan, dự án tập trung vào những thuộc tính có ảnh hưởng trực tiếp đến việc lập lịch học tập.</p>
+      <div class="data-grid">
+        <div class="data-panel"><h3>Thông tin công việc</h3><ul><li>Tên môn học và mã công việc</li><li>Mô tả nhiệm vụ và deadline</li><li>Mức độ quan trọng, trình độ người dùng và độ khó</li><li>Thời lượng ước tính</li><li>Quan hệ phụ thuộc giữa các nhiệm vụ</li></ul></div>
+        <div class="data-panel"><h3>Thông tin lập lịch</h3><ul><li>Khung giờ có thể học</li><li>Thời khóa biểu cố định</li><li>Tiến độ hoàn thành</li><li>Tùy chọn phiên học và thời gian nghỉ</li><li>Thời gian thực tế đã dành cho nhiệm vụ</li></ul></div>
+      </div>
+    </div></section>
+
+    <section class="content-section"><div class="container"><div class="kicker">05 · Used technologies</div><h2 class="section-title">Công cụ được sử dụng cho dự án</h2><p class="section-intro">Các công cụ được lựa chọn theo vai trò cụ thể trong hệ thống.</p><div class="tech-row"><span class="tech-pill">Python · Xử lý logic</span><span class="tech-pill">Python datetime · Tính thời gian</span><span class="tech-pill">FITUS API · Phân tích AI</span><span class="tech-pill">Streamlit · Giao diện</span><span class="tech-pill">SQLite · Lưu trữ dữ liệu</span></div></div></section>
+  </main>
+  <footer class="footer"><div class="container footer-inner"><span>© 2026 · Smart AI Assistant</span><span><a href="index.html">Trang chủ</a> · <a href="member.html">Thành viên</a></span></div></footer>
+</body>
+</html>
